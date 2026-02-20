@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1920px;
+    margin: 0;
+    
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 28px 0;
+    font-size: 16px;
+    color: #040062;
+    border-color: #DCE0E9;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+
+}
+
+.get-early-access {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    
+}
+.geab {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    border-radius: 20px;
+    width: 163px;
+    height: 38px;
+    background-color: #0013FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.header {
+    width: 1296px;
+    display: flex;
+    margin: 0 auto;
+    padding-top: 24px 0;    
+
+}
+.header_logo {
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+    color: #040062;
+
+}
+
+.text_menu {
+    text-decoration: none;
+    color: #040062;
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    
+}
+
